@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web App QA"
+  short_description: "Test browser journeys with evidence and controlled repair modes"
+  default_prompt: "Use $webapp-qa to test this web flow in report-only mode and capture reproducible evidence."
